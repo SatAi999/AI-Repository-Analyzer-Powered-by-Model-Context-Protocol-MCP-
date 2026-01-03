@@ -1,0 +1,13 @@
+{
+  "name": "repo-analyzer-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for AI repository analysis",
+  "mcpServers": {
+    "repo-analyzer": {
+      "command": "python",
+      "args": ["mcp_server.py"],
+      "cwd": ".",
+      "env": {}
+    }
+  }
+}

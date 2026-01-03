@@ -1,0 +1,15 @@
+# Optional dependencies for Local LLM Support
+# Install with: pip install -r requirements-local-llm.txt
+
+# Ollama (Recommended - Easiest)
+ollama>=0.1.0
+
+# OR llama-cpp-python (Direct Llama2)
+llama-cpp-python>=0.2.0
+
+# OR HuggingFace Transformers
+transformers>=4.35.0
+torch>=2.1.0
+accelerate>=0.25.0
+sentencepiece>=0.1.99
+protobuf>=4.25.0
